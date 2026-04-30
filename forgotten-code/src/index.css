@@ -1,0 +1,156 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo da página */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #fafafa, #00a23e);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.4s;
+}
+
+/* 🔴 Fundo quando erro */
+.erro-body {
+  background: linear-gradient(135deg, #ff0000, #430000);
+}
+
+/* Container principal */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* 🔴 Fundo do card quando erro */
+.erro-bg {
+  background: #fee2e2;
+  border: 2px solid #ef4444;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+/* Título */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 8px rgba(79, 70, 229, 0.3);
+}
+
+/* Botões padrão */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+/* Botão secundário (ex: voltar) */
+.botao-secundario {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.botao-secundario:hover {
+  background: #d1d5db;
+}
+
+/* Botão de perigo */
+.botao-perigo {
+  background: #ffffff;
+  color: rgb(157, 0, 0);
+  padding: 4px 12px;
+  transition: 0.3s;
+}
+
+.botao-perigo:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* Alerta base */
+.alerta {
+  margin-top: 5px;
+  margin-bottom: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+  animation: aparecer 0.3s ease;
+}
+
+/* Alerta de erro */
+.alerta-erro {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 2px solid #ef4444;
+}
+
+/* Alerta de sucesso */
+.alerta-sucesso {
+  background: #dcfce7;
+  color: #166534;
+  border: 2px solid #22c55e;
+}
+
+/* Animação */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Wrapper organiza logo + container */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo fora do container */
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
